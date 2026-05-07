@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx electron *)",
+      "Bash(npm start *)",
+      "Bash(npx install-electron *)",
+      "Bash(npm install *)",
+      "Bash(ELECTRON_MIRROR=\"https://npmmirror.com/mirrors/electron/\" npm install *)",
+      "Bash(python *)",
+      "Bash(git *)",
+      "Bash(ssh *)",
+      "Bash(gh auth *)",
+      "Bash(ssh-keygen *)"
+    ]
+  }
+}

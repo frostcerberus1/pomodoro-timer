@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>番茄钟</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Title bar -->
+    <div id="titlebar">
+      <span class="titlebar-title">番茄钟</span>
+      <div class="titlebar-controls">
+        <button id="btn-pin" title="置顶">📌</button>
+        <button id="btn-min" title="最小化">─</button>
+        <button id="btn-close" title="关闭">✕</button>
+      </div>
+    </div>
+
+    <!-- Timer display -->
+    <div id="timer-container">
+      <svg id="progress-ring" viewBox="0 0 200 200">
+        <circle class="ring-bg" cx="100" cy="100" r="88" />
+        <circle class="ring-progress" cx="100" cy="100" r="88" id="progress-circle" />
+      </svg>
+      <div id="timer-display">
+        <div id="time">25:00</div>
+        <div id="session-label">工作时间</div>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <div id="controls">
+      <button id="btn-start" class="ctrl-btn primary">开始</button>
+      <button id="btn-reset" class="ctrl-btn">重置</button>
+    </div>
+
+    <!-- Session dots -->
+    <div id="session-dots">
+      <span class="dot filled"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+
+    <!-- Settings -->
+    <div id="settings">
+      <div class="setting-row">
+        <label>工作时间 (分)</label>
+        <input type="number" id="work-duration" value="25" min="1" max="60">
+      </div>
+      <div class="setting-row">
+        <label>短休息 (分)</label>
+        <input type="number" id="short-break" value="5" min="1" max="30">
+      </div>
+      <div class="setting-row">
+        <label>长休息 (分)</label>
+        <input type="number" id="long-break" value="15" min="1" max="60">
+      </div>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
